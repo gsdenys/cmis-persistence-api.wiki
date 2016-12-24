@@ -1,1 +1,1 @@
-The Persistence class has as objective read the property configuration file and create a EntityManagerFactory object.
+The Persistence class has as objective read the property configuration file and create a __EntityManagerFactory__ object.
