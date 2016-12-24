@@ -4,5 +4,5 @@ Using the __createEntityManagerFactory__ static __Persistence__ method, you can 
 
 Each Persistence file needs to have the sufix __-cmis.properties__ and the follow properties.
 
-* cpa.url the CMIS URL
-* cpa.user the user that will connect at Repository
+* __cpa.url__ - The CMIS URL
+* __cpa.user__ - The user that will connect at Repository
