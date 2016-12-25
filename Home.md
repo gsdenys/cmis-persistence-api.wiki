@@ -1,4 +1,4 @@
-Persistence
-EntityManagerFactory
+* [[Persistence]]
+* [[EntityManagerFactory]]
 
 
