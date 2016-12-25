@@ -5,4 +5,7 @@ Using the __createEntityManagerFactory__ static __Persistence__ method, you can 
 Each Persistence file needs to have the sufix __-cmis.properties__ and the follow properties.
 
 * __cpa.url__ - The CMIS URL
-* __cpa.user__ - The user that will connect at Repository
+* __cpa.user__ - The user that will connect to the repository
+* __cpa.password__ - The password of user that will be connect to the repository
+* __cpa.repository__ - The repository defined as a default CMIS repository
+* __cpa.repositories__ - Others repositories that can be used to connect. using this property the user can define the alias to the repository. e.g _cpa.repositories=123-12345-1234-12[__repo01__]_ 
