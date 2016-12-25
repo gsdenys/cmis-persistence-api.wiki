@@ -11,6 +11,9 @@ Each Persistence file needs to have the sufix __-cmis.properties__ and the follo
 * __cpa.repositories__ (Optional) __-__ Others repositories that can be used to connect. Use this property to define an alias to repository. e.g __123A5-123-111112[repo01]__ (the alias is case sensitive).
 
 ## How To Use
+
+The code above will load the _sample-cmis.properties_ file and return an __EntityManagerFactory__ object. Remenber that it also store this object at the _factoryStore_ static _Map_. 
+
 ```java
 EntityManagerFactory factory = Persistence.createEntityManagerFactory("sample")
 ```
