@@ -8,4 +8,4 @@ Each Persistence file needs to have the sufix __-cmis.properties__ and the follo
 * __cpa.user__ - The user that will connect to the repository
 * __cpa.password__ - The password of user that will be connect to the repository
 * __cpa.repository__ - The repository defined as a default CMIS repository
-* __cpa.repositories__ - Others repositories that can be used to connect. You also can use this property to define an alias to repository. e.g __cpa.repositories=123A5[repo01],AFD3B[repo02]__ (the alias is case sensitive) 
+* __cpa.repositories__ - Others repositories that can be used to connect. Use this property to define an alias to repository. e.g __cpa.repositories=123A5[repo01],AFD3B[repo02]__ (the alias is case sensitive) 
