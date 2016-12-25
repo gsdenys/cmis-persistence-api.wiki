@@ -4,8 +4,13 @@ Using the __createEntityManagerFactory__ static __Persistence__ method, you can 
 
 Each Persistence file needs to have the sufix __-cmis.properties__ and the follow properties.
 
-* __cpa.url__ - The CMIS URL
-* __cpa.user__ - The user that will connect to the repository
-* __cpa.password__ - The password of user that will be connect to the repository
-* __cpa.repository__ - The repository defined as a default CMIS repository
-* __cpa.repositories__ - Others repositories that can be used to connect. Use this property to define an alias to repository. e.g __123A5-123-111112[repo01]__ (the alias is case sensitive) 
+* __cpa.url__ __-__ The CMIS URL
+* __cpa.user__ __-__ The user that will connect to the repository
+* __cpa.password__ __-__ The password of user that will be connect to the repository
+* __cpa.repository__ __-__ The repository defined as a default CMIS repository
+* __cpa.repositories__ (Optional) __-__ Others repositories that can be used to connect. Use this property to define an alias to repository. e.g __123A5-123-111112[repo01]__ (the alias is case sensitive).
+
+## How To Use
+```java
+EntityManagerFactory factory = Persistence.createEntityManagerFactory("sample")
+```
