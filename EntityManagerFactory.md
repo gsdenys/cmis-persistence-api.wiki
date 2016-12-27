@@ -1,0 +1,1 @@
+This class has the objective to create and manage all [[EntityManage]] objects that represent each one repository inside the ECM mapped and managed by Persistence static Object.
